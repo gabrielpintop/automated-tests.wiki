@@ -7,6 +7,7 @@ Cliente de código abierto de Reddit desarrollado en Java para dispositivos Andr
 
 - Iniciar sesión o entrar de forma anónima
 - Añadir cuenta
+- Seleccionar tema
 - Consultar subreddits
 - Consultar los posts de un subreddit
 - Crear post en un subreddit
