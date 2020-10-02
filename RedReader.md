@@ -6,6 +6,7 @@ Cliente de código abierto de Reddit desarrollado en Java para dispositivos Andr
 ### Funcionalidades core
 
 - Iniciar sesión o entrar de forma anónima
+- Añadir cuenta
 - Consultar subreddits
 - Consultar los posts de un subreddit
 - Crear post en un subreddit
