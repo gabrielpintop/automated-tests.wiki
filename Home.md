@@ -9,12 +9,10 @@
 
 ### Web
 
-#### Aplicación de pruebas
-
-[todoist](https://todoist.com/)
+#### Aplicación: [Todoist](https://todoist.com/)
+#### Estrategia: [Ver](https://todoist.com/)
 
 ### Móvil
 
-#### Aplicación de pruebas
-
-[RedReader](https://play.google.com/store/apps/details?id=org.quantumbadger.redreader&hl=es)
+#### Aplicación: [RedReader](https://play.google.com/store/apps/details?id=org.quantumbadger.redreader&hl=es)
+#### Estrategia: [Ver](https://todoist.com/)
