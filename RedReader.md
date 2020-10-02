@@ -23,11 +23,17 @@ Cliente de código abierto de Reddit desarrollado en Java para dispositivos Andr
 ### Recursos
 
 - Se cuenta con 8 horas de mano de obra de un ingeniero que estará enfocado en la definición de la estrategia de pruebas y la implementación de las mismas
-- Para el desarrollo de las pruebas se tiene el siguiente computador:
+- Para el desarrollo de las pruebas se tienen el siguiente computador:
 
-|Marca|Modelo|Procesador|CPU|Memoria|
+|Marca|Modelo|Procesador|CPU|Memoria|Sistema operativo|
 |---|---|---|---|---|
-|Apple|MacBook Pro 2019|Intel Core i5|1.4GHz|8 GB|
+|Apple|MacBook Pro 2019|Intel Core i5|1.4GHz|8 GB|10.15.6|
+
+- Se tiene el siguiente emulador de Android:
+
+|Modelo|Sistema operativo|
+|---|---|---|---|---|
+|Pixel 2|Android 9.0|
 
 ### Funcionalidades a probar
 
@@ -50,3 +56,9 @@ Se realizan pruebas a nivel de Sistema puesto que se probará el todo de la apli
 
 - Manuales en el caso de las pruebas exploratorias
 - Automáticas en el caso de de las pruebas E2E
+
+# Resultados de pruebas
+
+## Pruebas exploratorias
+
+Son realizadas las pruebas haciendo uso del emulador y guardando los reportes de las pruebas realizadas en cada uno de los dispositivos. Luego de esto se comparan los resultados al ejecutar cada de una de las funcionalidades
