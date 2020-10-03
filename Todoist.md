@@ -28,4 +28,5 @@ Dado el alcance de este parcial el objetivo principal de esta estrategia de prue
 * Realizar pruebas E2E de estos features que luego se puedan adaptar facilmente a un processo de regression visual. 
 
 # Exploración 
-Dado que al iniciar este parcial no conociamos nada sobre la APP se realizó una exploracion manual 
+Dado que al iniciar este parcial no conociamos nada sobre la APP se realizó una exploracion manual. En esta se realizaron los pasos necesarios para probar correctamente los features selccionados. Consecuentemente, esta exploracino manual terminió siendo basicamente lo mismo que las fotos tomadas para las pruebas VRT:
+
