@@ -1,9 +1,10 @@
-# Sobre la AUT
-## Descripción
+# Estrategia de pruebas
+## Sobre la AUT
+### Descripción
 Todoist es uno de los task managers más populares del mundo. Actualmente, como lo indican en su página principal, tienen 25 Millones de usuarios que en general han creado más de Mil Millones de Tasks. Esta es una app que se enfoca mucho en la facilidad de uso pero al mismo tiempo permite que en el caso que los usuarios lo necesiten se pueda volver mucho más compleja. 
 
 A pesar de que esta es una app que está disponible en mas de 7 plataformas diferentes, entre las cuales estan los wearables (relojes), para este parcial solo se le realizarán pruebas en su version web. 
-## Features
+### Features
 Como muchos de los task managers en el mercado los principales features de Todoist son crear proyectos y manipular tareas. Dicho esto, y teniendo en cuenta el bajo presupuesto de horas que se tienen para probar esta app se seleccionaron los siguientes features como principales. 
 * Hacer Login
 * Crear un Proyecto
@@ -12,4 +13,16 @@ Como muchos de los task managers en el mercado los principales features de Todoi
 * Borrar un Proyecto
 * Ver mi inbox 
 * Ver mis proximos tasks
-# Estrategia de pruebas
+
+## Contexto de ejecución
+### Presupuesto
+Dado que en el enunciado del parcial se indica que el tiempo estimado es de 8 horas y teniendo en cuenta que se esta realizado en parejas, se presupestaron 6 para la realizacion de todas las pruebas de esta AUT. Entre estas es necesario contemplar el tiempo que toma la documentación y el analisis de los resultados 
+### Infraestructura 
+Procesador: Intel Core i5, Memoria: 12GB RAM, Disco Duro: 1.00 TB SSD  
+### Frameworks
+Dado el presupesto se decidió utilizar la menor cantidad de frameworks posibiles, por lo que se seleccionó cypress para poder realizar las pruebas solicitadas.
+
+## Objetivos
+Dado el alcance de este parcial el objetivo principal de esta estrategia de pruebas es realizar una suite de pruebas que nos permita crear un processo de regression. Por esto se decidió:
+* Realizar primero una fase exploratoria del estado actual de la AUT y entender bien las funcionalidades de los features seleccionados
+* Realizar pruebas E2E de estos features que luego se puedan adaptar facilmente a un processo de regression visual. 
