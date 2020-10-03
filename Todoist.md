@@ -57,4 +57,22 @@ Dado que al iniciar este parcial no conociamos nada sobre la APP se realizó una
 ### Ver mi Inbox
 ![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/verinbox.png)
 
+# E2E
+Con los features seleccionados en mente, se realizaron las siguientes pruebas E2E:
+
+* Hacer Login
+* Crear un Proyecto
+* Crear un Task
+* Borrar un Task
+* Borrar un Proyecto
+* Ver mi inbox 
+* Ver mis proximos tasks
+
+Cabe resaltar que dado que el objetivo es realizar estas pruebas para utilizarlas en una suite de pruebas para realizar una regression visual los oraculos establecidos fueron simplesmente para el correcto funcionamiento de las cosas en los casos ideales ya que dado el presupuesto de tiempo que tenemos es mas importante realizarle la regression a la estructura general de cada feature y no a todos sus mensajes de possibles errores. 
+
+El archivo de pruebas generado se encuentra en la carpeta integracion de E2E o se puede observar [aqui](https://github.com/gabrielpintop/automated-tests/blob/main/web/E2E/cypress/integration/e2e.spec.js).
+
+# VRT 
+Finalmente, teniendo las pruebas E2E establecidas se seleccion una o varios lugares en estas pruebas para la toma de pantallazos con el objetivo de poder utilizar estas en un VRT. Con esto, ya seria posible realizar VRT con resemble.js cuando la AUT cambie de version. El archivo modificado se puede encontrar bajo la carpeta VRT o [aqui](https://github.com/gabrielpintop/automated-tests/blob/main/web/VRT/vrt.spec.js). Y los pantallazos tomados por esta se encuentran en [esta](https://github.com/gabrielpintop/automated-tests/tree/main/web/VRT/pantallazos) carpeta.
+
 
