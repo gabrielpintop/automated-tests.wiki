@@ -29,5 +29,32 @@ Dado el alcance de este parcial el objetivo principal de esta estrategia de prue
 
 # Exploración 
 Dado que al iniciar este parcial no conociamos nada sobre la APP se realizó una exploracion manual. En esta se realizaron los pasos necesarios para probar correctamente los features selccionados.
-###
+
+### Inicio
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/home.png)
+
+### Login
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/login.png)
+
+### Logged In
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/loggedin.png)
+
+### Crear Task
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/creartask.png)
+
+### Borrar Task
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/borrartask.png)
+
+### Crear Proyecto
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/crearproyecto.png)
+
+### Borrar Proyecto
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/borrarproyecto.png)
+
+### Ver Upcoming Tasks
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/verupcoming.png)
+
+### Ver mi Inbox
+![Home](https://raw.githubusercontent.com/gabrielpintop/automated-tests/main/web/Exploracion/verinbox.png)
+
 
