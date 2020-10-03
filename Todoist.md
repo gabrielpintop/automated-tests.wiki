@@ -26,3 +26,6 @@ Dado el presupesto se decidió utilizar la menor cantidad de frameworks posibile
 Dado el alcance de este parcial el objetivo principal de esta estrategia de pruebas es realizar una suite de pruebas que nos permita crear un processo de regression. Por esto se decidió:
 * Realizar primero una fase exploratoria del estado actual de la AUT y entender bien las funcionalidades de los features seleccionados
 * Realizar pruebas E2E de estos features que luego se puedan adaptar facilmente a un processo de regression visual. 
+
+# Exploración 
+Dado que al iniciar este parcial no conociamos nada sobre la APP se realizó una exploracion manual 
