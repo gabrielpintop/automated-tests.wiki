@@ -160,7 +160,7 @@ La ejecución de la suite de pruebas puede ser evidenciada en el siguiente video
 
 Son realizadas las pruebas haciendo uso del emulador y guardando los reportes de las pruebas realizadas en cada uno de los dispositivos. Luego de esto se comparan los resultados al ejecutar cada de una de las funcionalidades. A continuación se presentan los principales resultados encontrados al realizar estas pruebas que pueden ser indicios de bugs que deben ser corregidos.
 
-(Se reutilizan las capturas generadas ya que reflejan lo mismo que las tomadas manualmente)
+(Se reutilizan algunas de las capturas generadas ya que reflejan lo mismo que las tomadas manualmente)
 
 | Inicial  | Modificada | Errores |
 |---|---|---|
