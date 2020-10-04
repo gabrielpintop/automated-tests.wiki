@@ -213,5 +213,5 @@ Los cuales al pasar analizados en profundidad nos permiten dar a entender que ex
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/23.png"/>|0.18%|10) El orden de los elementos dentro de About es diferente|
 
 
-
+A partir de los resultados evidenciados con la suite de pruebas es posible plantear que se encontraron más de 10 bugs diferentes que pueden pasar a ser corregidos. Y a su vez, que la parte automatizada de las pruebas fue capaz de encontrar incluso más bugs de los reportados en la parte exploratoria o al menos dar la guianza de por donde habían errores
 
