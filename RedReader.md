@@ -69,6 +69,10 @@ Se realizan pruebas a nivel de Sistema puesto que se probará el todo de la apli
 
 # Suite de pruebas construida
 
+La suite de pruebas construida permite validar diferentes errores dentro de la aplicación RedReader puesto que esta primero permite identificar de primera mano errores latentes con pruebas de exploración manuales, luego pruebas más especificas sobre el comportamiento y el flujo que se debería tener por medio de Appium y las pruebas implementadas y finalmente hace uso de Ressemble JS para hacer VRT y evaluar cambios que a simple vista no son tan notorios por el ojo humano.
+
+Esta implementación permite detectar diferentes bugs y a medida que vaya siendo trabajada puede pasar a cubrir muchas más funcionalidades dentro de la aplicación.
+
 ### Requisitos para la ejecución
 
 1) Instalar Node JS https://nodejs.org/es/
@@ -128,6 +132,27 @@ La suite realiza las siguientes pruebas y toma una captura al realizar cada una 
 
 La ejecución de la suite de pruebas puede ser evidenciada en el siguiente video: https://www.youtube.com/watch?v=HrNspm2NZG0
 
+## Pruebas VRT con Ressemble JS
+
+En principio esta suite de pruebas se debe ejecutar una vez se haya ejecutado la suite de E2E ya que es allí donde se generan las capturas que serán utilizadas para poder realizar las validaciones necesarias.
+
+Se asume entonces que dentro de la carpeta `mobile/appium-testing/screenshots` existen dos carpetas con capturas para la versión limpia y la versión modificada de la aplicación y que dentro de cada carpeta existen imágenes en formato .png con un identificador número del 0 a n, donde la correspondencia entre las versiones está denotada por dicho identificador. 
+
+Una vez cumplidas estás asunciones simplemente se pasa a listar los elementos dentro de la carpeta `mobile/appium-testing/screenshots/limpia` que contiene las capturas que hacen referencia a la versión limpia de la aplicación y se empieza a comparar cada una de las imágenes en esta carpeta con su semejante en la carpeta `mobile/appium-testing/screenshots/modificada`.
+
+Siendo por ejemplo que la imagen `mobile/appium-testing/screenshots/limpia/0.png` se compara con la imagen `mobile/appium-testing/screenshots/modificada/0.png`. Y una vez termina la comparación, se imprime en consola el resultado del porcentaje de diferencia de ambas capturas, se guarda dentro de la carpeta ´results´ el resultado de la diferencia de las imágenes y se almacena en un objeto de resultados el contenido de la diferencia.
+
+Al final de la ejecución se tiene entonces una carpeta llamada ´results´ con diferentes imágenes que hacen referencia a la comparación realizada y un archivo llamado ´report.json´ que contiene la información de todos los resultados de comparación realizados. 
+
+En el caso de las imágenes generadas al comparar, estas muestran la diferencia de las mismas en color azul y se esta ignorando a su vez el status bar ya que allí cambia la hora dependiendo de la imagen. 
+
+### Ejecución
+
+1) Entrar a la carpeta `vrt-testing` y abrir un terminal en la raíz
+2) Instalar las dependencias con el comando `npm i`
+3) Ejecutar las pruebas con el comando `node index.js`
+
+La ejecución de la suite de pruebas puede ser evidenciada en el siguiente video: https://www.youtube.com/watch?v=ssBf6GxFs2w y la implementación en el archivo https://github.com/gabrielpintop/automated-tests/blob/main/mobile/vrt-testing/index.js
 
 # Resultados de pruebas
 
