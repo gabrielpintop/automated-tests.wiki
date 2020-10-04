@@ -87,7 +87,42 @@ Luego de eso se debe instalar alguna de las dos versiones y realizar las pruebas
 
 Finalmente, se debe explorar la aplicación utilizando las diferentes funcionalidades que nos presenta y en lo posible realizando capturas de pantalla con el fin de poder realizar comparaciones si se encuentran componentes diferentes
 
-## Pruebas e
+## Pruebas E2E con Appium
+
+(Esta suite de pruebas fue construida enfocada principalmente en los hallazgos presentados durante las pruebas exploratorias)
+
+Con el fin de poder validar de forma efectiva el comportamiento de la aplicación a partir del conocimiento de como se debería en verdad comportar, se optó por implementar pruebas por medio de Appium, una herramienta que permite hacer pruebas sobre aplicaciones móviles.
+
+Las pruebas implementadas pueden ser encontradas dentro del repositorio en el siguiente archivo https://github.com/gabrielpintop/automated-tests/blob/main/mobile/appium-testing/index.js
+
+En primera instancia se debe definir que emulador se usará para las pruebas y una vez seleccionado el mismo se empiezan a ejecutar las pruebas desarrolladas sobre la aplicación en su versión limpia y luego de esto sobre su versión modificada. Al final de ambas ejecuciones se imprime en consola el resultado de las pruebas realizadas y se obtiene una captura de diferentes vistas de la aplicación para cada una de sus versiones dentro de la carpeta `mobile/screenshots`. 
+
+La suite realiza las siguientes pruebas y toma una captura al realizar cada una de ellas las cuales son guardadas con un identificador:
+
+1) Ocultar el modal de inicio de sesión seleccionando el modo anónimo
+2) Probar cada una de las opciones de la primer vista de la aplicación (subreddits) con el fin de evaluar que al seleccionar cada uno de estos elementos se dirija de forma correcta a la vista asociada al mismo. Esto se hace evaluando los títulos mostrados con el nombre de la opción seleccionada
+3) A su vez que una vez se selecciona una opción, sea posible volver a la pantalla principal de la aplicación
+4) Prueba que sea posible abrir el modal de opciones desde la vista principal
+5) Prueba que sea posible abrir la selección de cuentas, que el título coincida con la opción seleccionada y que se pueda ocultar la selección de cuentas
+6) Prueba que sea posible abrir la selección de temas, que el título coincida con la opción seleccionada y que se pueda ocultar esta selección de temas
+7) Prueba que sea posible ingresar a los ajustes de la aplicación
+8) Valida cada una de las opciones de los ajustes puedan ser abiertas y que el título presentado coincida con el nombre de la opción seleccionada
+9) Prueba abrir en específico la vista de "About"
+10) Prueba abrir la licencia y regresar
+11) Prueba abrir los cambios nuevos (What's new) y regresar
+12) Prueba regresar a la vista de ajustes
+
+* La prueba 1 puede ser vista en la función `main`, las pruebas 2 y 3 en la función `testSubreddits`, las pruebas 4-5-6 en la función `testMainOptions`, las pruebas 7 y 8 en la función `testSettings` y las pruebas 9-10-11 y 12 en la función `testAbout` 
+
+### Ejecución
+
+1) Ejecutar appium con el comando `appium` en un terminal
+2) Entrar a la carpeta `appium-testing` y abrir un terminal en la raíz
+3) Instalar las dependencias con el comando `npm i`
+4) Ejecutar las pruebas con el comando `node index.js nombreEmulador`. Donde se debe reemplazar `nombreEmulador` por el nombre del emulador que se está ejecutando
+
+La ejecución de la suite de pruebas puede ser evidenciada en el siguiente video: https://www.youtube.com/watch?v=HrNspm2NZG0
+
 
 # Resultados de pruebas
 
