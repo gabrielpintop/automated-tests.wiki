@@ -1,3 +1,8 @@
+# Contenido
+- [Estrategia de pruebas](https://github.com/gabrielpintop/automated-tests/wiki/RedReader/_edit#estrategia-de-pruebas)
+- [Suite de pruebas](https://github.com/gabrielpintop/automated-tests/wiki/RedReader/_edit#suite-de-pruebas-construida)
+- [Resultados de pruebas](https://github.com/gabrielpintop/automated-tests/wiki/RedReader/_edit#resultados-de-pruebas)
+
 # Estrategia de pruebas
 ## Sobre la aplicación
 
