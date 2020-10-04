@@ -207,6 +207,10 @@ Los cuales al pasar analizados en profundidad nos permiten dar a entender que ex
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/5.png"/>|11.50%|4) El color del loading bar parece ser diferente|
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/14.png"/>|47.52%|5) Donde debería salir el modal de "Reddit Accounts", este no se encuentra presente|
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/15.png"/>|29.52%|6) Donde debería salir el modal de "Themes", sale el modal de "RedditAccounts"|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/17.png"/>|1.62%|7) Parecen faltar subtitulos dentro de "Appearance"|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/18.png"/>|0.68%|8) Parecen faltar subtitulos dentro de "Behaviour"|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/20.png"/>|0.04%|9) Parecen faltar subtitulos dentro de "Cache"|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/23.png"/>|0.18%|10) El orden de los elementos dentro de About es diferente|
 
 
 
