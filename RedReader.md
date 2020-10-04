@@ -173,3 +173,41 @@ Son realizadas las pruebas haciendo uso del emulador y guardando los reportes de
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/appium-testing/screenshots/limpia/17.png"/>|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/appium-testing/screenshots/modificada/17.png"/>|9) En los ajustes de "Appearance" no se muestra el color del Navbar|
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/manual/WhatsNewCorrect.png"/>|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/manual/WhatsNewCrash.png"/>|10) Al hacer clic en "Whats New" dentro de Settings/About la aplicación se cierra|
 |<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/appium-testing/screenshots/limpia/1.png"/>|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/manual/BackCrash.png"/>|11) Al hacer clic en el botón de regresar dentro de alguna de las opciones de "Settings", la aplicación se cierra|
+
+### Pruebas E2E
+
+Al finalizar la ejecución de las pruebas se obtuvieron los siguientes resultados: 
+
+<img src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/appium-testing/AppiumResults.png" />
+
+Donde al analizarlos a profundidad permiten identificar los siguientes errores:
+
+1) Al hacer clic en "Front Page" se carga la vista de "All Subreddits"
+2) Al hacer clic en "All Subreddits" se carga la vista de "Front Page"
+3) No se abre el modal de "Reddit Accounts" al hacer clic en la opción de Accounts en el menú de selección
+4) El texto del modal que se abre en la selección de temas al hacer clic en la opción de "Themes" no corresponde con lo esperado
+5) Se presenta un error intentando volver dentro de "License"
+6) Se presenta un error intentando volver dentro de "What's New"
+7) Se presenta un error intentando volver dentro de "About"
+
+Por lo que con estas pruebas es posible identificar a priori la mayoría de los errores encontrados en las pruebas exploratorias y adicionalmente da indicios de que hay problemas dentro de la vista de About y los botones de regresar
+
+## Pruebas VRT
+
+Una vez se realizó la comparación de las capturas se presentaron los siguientes resultados
+
+<img src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/VRTResults.png">
+
+Los cuales al pasar analizados en profundidad nos permiten dar a entender que existen vistas que presentan diferencias significativas que si entramos a analizar permiten inferir lo siguiente (se muestran los errores no repetidos en la comparación):
+
+| Comparación  | Porcentaje | Errores |
+|---|---|---|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/0.png"/>|5.13%|1) Hay una diferencia significativa en el color del navbar<br>2) El texto en el modal de seleccionar el modo de inicio de sesión es diferente|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/1.png"/>|5.30%|3) El subtitulo "Subscribed Subreddits" parece no estar presente y las opciones se ven corridas|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/5.png"/>|11.50%|4) El color del loading bar parece ser diferente|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/14.png"/>|47.52%|5) Donde debería salir el modal de "Reddit Accounts", este no se encuentra presente|
+|<img width="300" src="https://github.com/gabrielpintop/automated-tests/raw/main/mobile/vrt-testing/results/15.png"/>|29.52%|6) Donde debería salir el modal de "Themes", sale el modal de "RedditAccounts"|
+
+
+
+
