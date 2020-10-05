@@ -27,6 +27,15 @@ Dado el alcance de este parcial el objetivo principal de esta estrategia de prue
 * Realizar primero una fase exploratoria del estado actual de la AUT y entender bien las funcionalidades de los features seleccionados
 * Realizar pruebas E2E de estos features que luego se puedan adaptar fácilmente a un proceso de regresión visual. 
 
+# Suite de pruebas construida
+
+La suite de pruebas construida nos permite validar el correcto funcionamiento de los features seleccionados como principales. Esta empieza identificando la app utilizando las pruebas exploratorias y luego valida el correcto funcionamiento de esto utilizando pruebas e2e. Finalmente, se sugiere la modificación de estas pruebas para poder hacer uso de alguna herramienta como Ressemble JS para hacer VRT y evaluar los cambios que a simple vista no se ven. 
+
+### Requisitos para la ejecución
+
+1) Instalar Node JS https://nodejs.org/es/
+2) Instalar los paquetes necesarios bajo cada carpeta utilizando el comando _npm install_
+3) Ejecutar Cypress utilizando _cypress open_ o _cypres run ._
 # Exploración 
 Dado que al iniciar este parcial no conocíamos nada sobre la APP se realizó una exploración manual. En esta se realizaron los pasos necesarios para probar correctamente los features seleccionados.
 
